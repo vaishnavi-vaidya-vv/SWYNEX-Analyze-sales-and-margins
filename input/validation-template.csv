@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Net Sales = 699180; Gross Profit = 244662.88,Net Sales = 699180; Gross Profit = 244662.88,PASS,Monthly_Summary and Category_Summary sheets
+T02,Missing or empty input,No transaction records; sales and profit totals should not be calculated.,PivotTable created successfully but displayed no data.,PASS,empty-test.csv and empty PivotTable in test workbook
+T03,Constraint violation,,,,
